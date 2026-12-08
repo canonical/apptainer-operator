@@ -46,7 +46,7 @@ requires-dist = [
     { name = "coverage", extras = ["toml"], marker = "extra == 'dev'", specifier = "~=7.16" },
     { name = "flake8", marker = "extra == 'dev'" },
     { name = "ops", specifier = "~=3.9" },
-    { name = "ops", extras = ["testing"], marker = "extra == 'dev'", specifier = "~=3.9" },
+    { name = "ops", extras = ["testing"], marker = "extra == 'dev'", specifier = "~=3.10" },
     { name = "pylint", marker = "extra == 'dev'" },
     { name = "pyright", marker = "extra == 'dev'" },
     { name = "pytest", marker = "extra == 'dev'" },
@@ -526,16 +526,16 @@ wheels = [
 
 [[package]]
 name = "ops"
-version = "3.9.0"
+version = "3.10.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "opentelemetry-api" },
     { name = "pyyaml" },
     { name = "websocket-client" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/0f/03/d87306f7e704a0f75f461d40d6141bfbd1ea38ba329ca0e88f6c3a20cfd5/ops-3.9.0.tar.gz", hash = "sha256:f8fd7fa05359e9fc057663b1a652602f5803db0b37e1bbfe9b63971c54e4b3b3", size = 420379, upload-time = "2026-10-08T05:36:18.184Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b0/d1/162c2ae983930c3265d5b71b29d1b52bd1e88f71fde1838147ebbf24937e/ops-3.10.1.tar.gz", hash = "sha256:47b115808a07b947c7c371fab5dd2d0f55b173a294c66130a550925e9c36b93b", size = 445577, upload-time = "2026-12-04T04:20:47.169Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/7f/2f/faf83b14fd88c0e5ae26a4f5eb66f06f708fe322223823acfd45f8d32594/ops-3.9.0-py3-none-any.whl", hash = "sha256:2dc7a77edae408886ccd348be590df0e03589dfe5e3e115e238d5746850eed0c", size = 219271, upload-time = "2026-10-08T05:36:14.03Z" },
+    { url = "https://files.pythonhosted.org/packages/70/2c/4e8502e7c65a2c6e61110026be2baf7bf20eb2ef4c05d84570c357a9e6d2/ops-3.10.1-py3-none-any.whl", hash = "sha256:0897469b92555ca5aae479559e125fe2dea78c2b091e0c05e2341c7875695ac9", size = 229290, upload-time = "2026-12-04T04:20:43.35Z" },
 ]
 
 [package.optional-dependencies]
@@ -545,16 +545,16 @@ testing = [
 
 [[package]]
 name = "ops-scenario"
-version = "8.9.0"
+version = "8.10.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "ops" },
     { name = "pyyaml" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/2c/c7/51b9878f732ffb5363ec34c9a078db3f8fbb691c1fc3d225d959d1f9c6c0/ops_scenario-8.9.0.tar.gz", hash = "sha256:08e4aae5d6306f0a0b772c806d6f72d8238e106459303d2fb9288b72cbcc348f", size = 132424, upload-time = "2026-10-08T05:36:19.545Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/2d/f1/a014f1517974cc7b0dc7426b47c72482e50d895e44d5820e5af15733062f/ops_scenario-8.10.1.tar.gz", hash = "sha256:452119432417d88c67e688083912ae7fc2e51c10d65f84bd4b59cb855617b30b", size = 158488, upload-time = "2026-12-04T04:20:48.752Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/2b/f8/2c2d655af358c708e49f8bffa0f40b4fa81e84ad9c234372543f143bc737/ops_scenario-8.9.0-py3-none-any.whl", hash = "sha256:a6ff1ed5d0f71b419cf9aa36c85094afbd4fb44bae0567a151634f8d0dde2351", size = 75885, upload-time = "2026-10-08T05:36:15.641Z" },
+    { url = "https://files.pythonhosted.org/packages/52/1b/81311ba843cad2cc8bac54ce672241d600f795749a1edc2742fef9f4d877/ops_scenario-8.10.1-py3-none-any.whl", hash = "sha256:beec45682aaca39fc57b79350e7917ca4049c50c82a34473de58710ece63437e", size = 89395, upload-time = "2026-12-04T04:20:44.645Z" },
 ]
 
 [[package]]

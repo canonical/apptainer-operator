@@ -36,6 +36,7 @@ dev = [
     "ruff",
     "codespell",
     "pyright",
+    "charmlint~=0.3",
 
     # TiCS scan dependencies
     "flake8",

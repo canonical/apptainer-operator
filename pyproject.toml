@@ -17,7 +17,7 @@ name = "apptainer"
 version = "0.0"
 requires-python = ">=3.12"
 dependencies = [
-    "ops ~= 3.10",
+    "ops~=3.11",
     "charmed-hpc-libs ~= 0.8",
     "charmed-slurm-oci-runtime-interface ~= 1.0",
     "charmed-slurm-slurmctld-interface ~= 0.1",
@@ -36,7 +36,7 @@ dev = [
     "ruff",
     "codespell",
     "pyright",
-    "charmlint~=0.3",
+    "charmlint~=0.6",
 
     # TiCS scan dependencies
     "flake8",
